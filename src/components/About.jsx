@@ -64,7 +64,7 @@ export default function About() {
               Hire Me
             </button>
             <a
-              href="/Sumit_Resume.pdf" target="_blank" rel="noopener noreferrer"
+              href="/Sumit_resume.pdf" target="_blank" rel="noopener noreferrer"
               download
               className="px-6 py-3 border border-white/20 text-gray-300 hover:bg-white/5 font-semibold rounded-lg transition-all duration-200 active:scale-95"
             >
